@@ -28,5 +28,5 @@ logging:
 
 app:
   jwt:
-    secret: ${JWT_SECRET:chave-temporaria-apenas-para-desenvolvimento-local-trocar-em-producao}
-    expiration-ms: 86400000
+    secret: ${JWT_SECRET:r9B5AOpaA+XUTPnNyhYi3jvGAvdLKVW2G/Eh3ZfjOTA=}
+    expiration-ms: 3600000
